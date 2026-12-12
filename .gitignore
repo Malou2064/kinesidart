@@ -5,3 +5,6 @@ Photos/
 *mdp*
 *password*
 *.env
+
+# QR code et affiche à imprimer (gardés sur le PC)
+QR code/

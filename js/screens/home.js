@@ -21,6 +21,7 @@ Screens.home = {
         ${Screens.sync.badge()}
       </div>
       <div class="page">
+        ${Install.banner()}
         <div class="home-grid">
           ${resume}
           <button class="tile coral" data-a="play" data-mode="x01" data-cat="classic">
@@ -71,6 +72,8 @@ Screens.home = {
       </div>`;
   },
   actions: {
+    install: () => Install.run(),
+    'install-hide': () => Install.hide(),
     play(el) {
       Screens.new.initDraft(el.dataset.mode, el.dataset.cat);
       App.go('/new');
