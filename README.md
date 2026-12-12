@@ -13,6 +13,8 @@ Puis ouvrir http://localhost:8080. Un téléphone sur le même Wi-Fi peut l'ouvr
 
 ## Mettre en ligne
 
+**En ligne : https://malou2064.github.io/kinesidart/** (GitHub Pages, dépôt `Malou2064/kinesidart`). Pour publier une nouvelle version : changer `VERSION` dans `sw.js`, puis `git commit` et `git push` ; le site se met à jour en une minute.
+
 C'est un site statique, sans compilation : il suffit d'héberger le dossier tel quel (GitHub Pages, Netlify, Cloudflare Pages…). Ensuite, sur le téléphone : ouvrir l'adresse puis
 - iPhone/iPad (Safari) : Partager → « Sur l'écran d'accueil »
 - Android (Chrome) : menu ⋮ → « Installer l'application »
