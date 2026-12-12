@@ -1,0 +1,7 @@
+# Jamais en ligne : photos de travail, réglages locaux, notes et mots de passe
+Photos/
+.claude/
+*.txt
+*mdp*
+*password*
+*.env
