@@ -1,6 +1,6 @@
 // Service worker : l'appli fonctionne hors connexion une fois installée.
 // Pense à changer VERSION à chaque mise en ligne d'une nouvelle version.
-const VERSION = 'kinesidart-v6';
+const VERSION = 'kinesidart-v7';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'js/util.js', 'js/config.js', 'js/store.js', 'js/sync.js', 'js/checkout.js', 'js/modes.js', 'js/engine.js', 'js/bot.js', 'js/stats.js', 'js/ui.js', 'js/install.js',

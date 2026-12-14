@@ -127,7 +127,8 @@ const Engine = (() => {
     snapshot(st);
     const res = applyDart(st, d);
     const ends = isLegRes(res) || res.bust || res.endTurn || st.turn.length >= 3;
-    if (ends && confirm) {
+    // 3e fléchette saisie : la volée est validée automatiquement (pas besoin d'« Envoyer »)
+    if (ends && confirm && st.turn.length < 3) {
       st.pending = { legWin: isLegRes(res) ? res.legWin : null, bust: !!res.bust, endTurn: true };
       return { flash: res.flash || null, pending: true };
     }
